@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("task4-csharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6efa89eec2f5a92faea3e4b99d517b508a6b71e5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3f73c46475e17b47c23d16b09c2f994bb79e08a8")]
 [assembly: System.Reflection.AssemblyProductAttribute("task4-csharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("task4-csharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
