@@ -1,0 +1,80 @@
+classDiagram
+    class User {
+        -int id
+        -string name
+        -string email
+        -string passwordHash
+        +login() bool
+        +logout() void
+        +createProject(name) Project
+    }
+    class Admin {
+        +manageUsers() void
+        +deleteProject(project) void
+    }
+    class Project {
+        -int id
+        -string name
+        -string description
+        -Date startDate
+        -Date endDate
+        +addTask(task) void
+        +removeTask(task) void
+        +addMember(user) void
+        +getProgress() float
+    }
+    class Task {
+        -int id
+        -string title
+        -string description
+        -Date deadline
+        -Priority priority
+        -Status status
+        +assignTo(user) void
+        +changeStatus(status) void
+        +addComment(comment) void
+        +isOverdue() bool
+    }
+    class Comment {
+        -int id
+        -string text
+        -DateTime createdAt
+        +edit(text) void
+    }
+    class Category {
+        -int id
+        -string name
+        -string color
+    }
+    class Notification {
+        -int id
+        -string message
+        -bool isRead
+        +send() void
+        +markAsRead() void
+    }
+    class Status {
+        <<enumeration>>
+        New
+        InProgress
+        Done
+        Cancelled
+    }
+    class Priority {
+        <<enumeration>>
+        Low
+        Medium
+        High
+    }
+
+    User <|-- Admin
+    User "1" --> "0..*" Project : owns
+    Project "0..*" o-- "1..*" User : members
+    Project "1" *-- "0..*" Task : contains
+    Task "0..*" --> "0..1" User : assignee
+    Task "1" *-- "0..*" Comment : has
+    Comment "0..*" --> "1" User : author
+    Task "0..*" --> "0..1" Category : belongs to
+    Task ..> Status
+    Task ..> Priority
+    User "1" --> "0..*" Notification : receives

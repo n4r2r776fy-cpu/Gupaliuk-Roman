@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "cPDuzgg2LNI=",
+  "success": true,
+  "projectFilePath": "D:\\Нова папка (3)\\Gupaliuk Roman\\task4-csharp\\task4-csharp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\romag\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\romag\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\romag\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\romag\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.34\\microsoft.netcore.app.host.win-x64.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
