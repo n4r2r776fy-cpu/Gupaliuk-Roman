@@ -68,4 +68,4 @@ UML (Unified Modeling Language) це універсальна мова для г
 - **Залежність:** Task використовує перелічення Status і Priority.
 
 ## Діаграма
-Вихідний код діаграми (Mermaid) лежить у файлі [diagram.mmd](mermaid-diagram-2026-12-18-093639.png).
+Вихідний код діаграми (Mermaid) лежить у файлі (mermaid-diagram-2026-12-18-093639.png).
